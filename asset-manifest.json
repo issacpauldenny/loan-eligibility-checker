@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/loan-eligibility-checker/static/css/main.9d24e533.css",
+    "main.js": "/loan-eligibility-checker/static/js/main.2c1c77ba.js",
+    "static/js/453.dd8bfb69.chunk.js": "/loan-eligibility-checker/static/js/453.dd8bfb69.chunk.js",
+    "index.html": "/loan-eligibility-checker/index.html",
+    "main.9d24e533.css.map": "/loan-eligibility-checker/static/css/main.9d24e533.css.map",
+    "main.2c1c77ba.js.map": "/loan-eligibility-checker/static/js/main.2c1c77ba.js.map",
+    "453.dd8bfb69.chunk.js.map": "/loan-eligibility-checker/static/js/453.dd8bfb69.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9d24e533.css",
+    "static/js/main.2c1c77ba.js"
+  ]
+}
